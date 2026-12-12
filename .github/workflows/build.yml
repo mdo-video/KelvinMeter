@@ -28,6 +28,8 @@ jobs:
         with:
           gradle-version: 8.7
 
+      - name: Apply Fluid layout
+        run: python3 tools/apply_fluid.py src
       - name: Build debug APK
         working-directory: src
         run: gradle assembleDebug --no-daemon

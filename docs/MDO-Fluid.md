@@ -1,0 +1,2 @@
+# KelvinMeter — Fluid native adapter
+The measurement dashboard leads with the live reading, followed by preview and original controls. Shared gradient/outline geometry. Camera2, AWB, white balance, color scale, springs, clipboard and signing unchanged. The archive remains the original source; checked overlay applied after extraction. Native adapter serves camera-sensitive apps; device testing required.
